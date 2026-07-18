@@ -13,6 +13,13 @@ DOI: https://doi.org/10.54878/h9yb8c42
 The project implements a diversified stacked ensemble of machine learning models to accurately predict concrete compressive strength using the UCI benchmark dataset. It also includes cross-model feature analysis to provide interpretable insights for practical mix design.
 </p>
 
+<p>
+  <strong>Cite the Application, Models, and Source Code:</strong>
+  <a href="https://doi.org/10.5281/zenodo.21425093">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21425093.svg" alt="Repository DOI">
+  </a>
+</p>
+
 <h2>Contents</h2>
 <ul>
   <li>Standalone prediction application</li>
